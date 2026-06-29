@@ -1,0 +1,8 @@
+import streamlit as st
+import pandas as pd
+import numpy as np
+st.title("🚀 My Cloud Dashboard")
+st.write("Hello World! This app is running live from the cloud.")
+# Add a simple interactive slider
+number = st.slider("Select a number", 1, 100, 50)
+st.write(f"The squared value of {number} is {number**2}")
